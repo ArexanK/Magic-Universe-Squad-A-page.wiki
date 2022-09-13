@@ -34,11 +34,8 @@ Om het projectstructuur te bouwen hebben we onderlings verdeeld hoe wij HTML, CS
 
  
 
-
-
-
-
-
 # Integreren
+
+Github-
 
 # Testen
