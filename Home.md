@@ -32,6 +32,8 @@ Wij zijn begonnen met het maken van verschillende schetsen en hebben uiteindelij
 Om het projectstructuur te bouwen hebben we onderlings verdeeld hoe wij HTML, CSS en Javascript gaan rouleren binnen het team zodat ieder de kans krijgt om een onderdeel te coderen. Arexan heeft eerst de opdracht geforkt vanuit Github en een index.html - style.css - main.js aangemaakt en opnieuw gepusht zodat de rest van het team een pull konden doen. Vervolgens hebben we besproken hoe wij de opmaak gaan maken in onze index.html pagina. Omdat het idee een kaartenspel is hebben wij voornamelijk div class= "container" + div class="card" gebruikt om alle 25 kaarten aan te maken en vervolgens gestyled in CSS met .container en .card, met deze basis kunnen wij verder bouwen en stylen in CSS en Javascript. 
  
 
+
+
  
 
 # Integreren
