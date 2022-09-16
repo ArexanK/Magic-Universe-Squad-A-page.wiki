@@ -34,6 +34,16 @@ Om het projectstructuur te bouwen hebben we onderlings verdeeld hoe wij HTML, CS
 
 
 
+
+
+Flexbox 
+Grid
+Media Queries
+
+
+
+
+
  
 
 # Integreren
