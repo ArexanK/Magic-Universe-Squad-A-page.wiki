@@ -6,8 +6,9 @@ Wij zijn begonnen met een team canvas waar wij onze doelen, verwachtingen en rol
 * Celine - overzicht en planning
 * Sanne - vormgeving en styling
 * Robin - Schetsen
-* Cathelijn- reseacher (Googlen)
+* Cathelijn - reseacher (Googlen)
 * Arexan - Github (push, fork, wiki, read me)
+*Fatima - 
 
 Naast bovenstaande rollen zullen we samen het project coderen in html, css, JavaScript. 
 
