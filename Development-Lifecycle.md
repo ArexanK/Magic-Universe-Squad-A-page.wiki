@@ -1,0 +1,59 @@
+# Analyseren
+
+De opdracht voor leertaak 2; het maken van een Squad page met alle visitekaartjes van leertaak 1. Squad is verdeeld in groepjes van 5 teamleden.
+Wij zijn begonnen met een team canvas waar wij onze doelen, verwachtingen en rollen hebben beschreven. Samen hebben wij besproken wat onze ideeën zijn voor het project en wie welke rol op zich neemt. 
+
+* Celine - overzicht en planning
+* Sanne - vormgeving en styling
+* Robin - Schetsen
+* Cathelijn - reseacher (Googlen)
+* Arexan - Github (push, fork, wiki, read me)
+* Fatima - 
+
+Naast bovenstaande rollen zullen we samen het project coderen in HTML, CSS, JavaScript. 
+
+
+
+
+![team canvas- magic universe](https://user-images.githubusercontent.com/94745953/189851159-744a7e46-ab82-4b38-9ee9-f61ec188ab68.jpeg)
+
+
+
+# Ontwerpen
+
+We zijn begonnen met het maken van verschillende schetsen en hebben uiteindelijk een schets gezamenlijk uitgekozen. Robin heeft de laatste versie geschetst. Het idee is dat alle visite kaartjes (25 kaartjes van squad A) samen een kaartenspel vormen. De kaarten (visitekaartjes) zijn dan onderaan de pagina verzameld op een rij. Door te klikken op je gekozen kaart springt de kaart naar boven en wordt visitekaartje zichtbaar met gegevens van de developer. 
+
+
+![schets magic universe](https://user-images.githubusercontent.com/94745953/189854980-62d20de9-60c3-4b1b-9ef4-1f359bafe421.jpeg)
+
+
+Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu teveel werk is om de kaart naar het midden te vergroten. Het plan is nu om de kaart recht omhoog te laten springen. Als de kaart omhoog is, is het mogelijk om via een link naar het visitekaartje van de eigenaar te gaan.
+
+# Bouwen 
+ 
+Om de projectstructuur te behouden, hebben we onderling afgesproken hoe wij HTML, CSS en Javascript gaan verdelen binnen het team zodat iedereen de kans krijgt om een onderdeel te coderen. Arexan heeft eerst de opdracht geforkt vanuit Github en een index.html, style.css, main.js aangemaakt en vervolgens gepusht zodat de rest van het team een pull konden doen. Vervolgens hebben we besproken hoe wij de opmaak gaan maken in onze index.html pagina. Omdat het idee een kaartenspel is hebben wij voornamelijk div class= "container" + div class="card" gebruikt om alle 25 kaarten aan te maken en vervolgens gestyled in CSS met .container en .card, met deze basis kunnen wij verder bouwen en stylen in CSS en Javascript. 
+
+
+ 
+
+
+
+
+
+Flexbox 
+Grid
+Media Queries
+
+
+
+
+
+ 
+
+# Integreren
+
+Github-
+
+# Testen
+
+We zijn tijdens het bouwen continue aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. 
