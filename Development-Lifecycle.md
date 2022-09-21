@@ -5,10 +5,11 @@ Wij zijn begonnen met een team canvas waar wij onze doelen, verwachtingen en rol
 
 * Celine - overzicht en planning
 * Sanne - vormgeving en styling
-* Robin - Schetsen
+* Robin - schetsen
 * Cathelijn - reseacher (Googlen)
 * Arexan - Github (push, fork, wiki, read me)
-* Fatima - 
+
+Later heeft Fatima zich bij het project gevoegd. We zijn nu met 6 teamleden.
 
 Naast bovenstaande rollen zullen we samen het project coderen in HTML, CSS, JavaScript. 
 
