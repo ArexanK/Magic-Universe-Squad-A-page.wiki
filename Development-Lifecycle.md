@@ -33,21 +33,12 @@ Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu tev
  
 Om de projectstructuur te behouden, hebben we onderling afgesproken hoe wij HTML, CSS en Javascript gaan verdelen binnen het team zodat iedereen de kans krijgt om een onderdeel te coderen. Arexan heeft eerst de opdracht geforkt vanuit Github en een index.html, style.css, main.js aangemaakt en vervolgens gepusht zodat de rest van het team een pull konden doen. Vervolgens hebben we besproken hoe wij de opmaak gaan maken in onze index.html pagina. Omdat het idee een kaartenspel is hebben wij voornamelijk div class= "container" + div class="card" gebruikt om alle 25 kaarten aan te maken en vervolgens gestyled in CSS met .container en .card, met deze basis kunnen wij verder bouwen en stylen in CSS en Javascript. 
 
-
- 
-
-
-
-
-
-Flexbox 
-Grid
-Media Queries
-
-
-
-
-
+We hebben gewerkt met verschillende methoden. Voorbeelden hiervan zijn:
+* classes
+* :root met variabelen
+* display: flex/grid
+* :hover
+* @media
  
 
 # Integreren
@@ -56,4 +47,4 @@ Github-
 
 # Testen
 
-We zijn tijdens het bouwen continue aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. 
+We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. 
