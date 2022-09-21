@@ -1,7 +1,6 @@
 # Analyseren
 
-De opdracht voor leertaak 2; het maken van een Squad page met alle visitekaartjes van leertaak 1. Squad is verdeeld in groepjes van 5 teamleden.
-Wij zijn begonnen met een team canvas waar wij onze doelen, verwachtingen en rollen hebben beschreven. Samen hebben wij besproken wat onze ideeën zijn voor het project en wie welke rol op zich neemt. 
+De opdracht voor de tweede leertaak is het maken van een squadpage met alle visitekaartjes van leertaak 1. De squad is verdeeld in groepjes van 5 teamleden. We zijn begonnen met een team canvas waar wij onze doelen, verwachtingen en rollen hebben beschreven. Samen hebben wij besproken wat onze ideeën zijn voor het project en wie welke rol op zich neemt. 
 
 * Celine - overzicht en planning
 * Sanne - vormgeving en styling
