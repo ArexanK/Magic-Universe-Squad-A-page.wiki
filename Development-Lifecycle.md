@@ -43,8 +43,8 @@ We hebben gewerkt met verschillende methoden. Voorbeelden hiervan zijn:
 
 # Integreren
 
-Github-
+Als het project klaar is, gaan we deze live zetten via GitHub.
 
 # Testen
 
-We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. 
+We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. Vervolgens gaan we weer terug naar het bouwen.
