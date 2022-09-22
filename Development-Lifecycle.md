@@ -46,12 +46,27 @@ Vervolgens hebben we geprobeerd dat de kaart omhoog gaat en in het midden draait
 Om de projectstructuur te behouden, hebben we onderling afgesproken hoe wij HTML, CSS en Javascript gaan verdelen binnen het team zodat iedereen de kans krijgt om een onderdeel te coderen. Arexan heeft eerst de opdracht geforkt vanuit Github en een index.html, style.css, main.js aangemaakt en vervolgens gepusht zodat de rest van het team een pull konden doen. Vervolgens hebben we besproken hoe wij de opmaak gaan maken in onze index.html pagina. Omdat het idee een kaartenspel is hebben wij voornamelijk div class= "container" + div class="card" gebruikt om alle 25 kaarten aan te maken en vervolgens gestyled in CSS met .container en .card, met deze basis kunnen wij verder bouwen en stylen in CSS en Javascript. 
 
 We hebben gewerkt met verschillende methoden. Voorbeelden hiervan zijn:
+
+HTML/CSS:
 * classes
 * :root met variabelen
 * display: flex/grid
 * :hover
 * @media
+* keyframes
+
+Javascript:
+* foreach loop
+* toggle
+* array.prototype.slice
+* .length
+* const - let
+* setTimeout
+* addEvenListener 
  
+
+
+
 
 # Integreren
 
