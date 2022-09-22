@@ -27,8 +27,7 @@ We zijn begonnen met het maken van verschillende schetsen en hebben uiteindelijk
 
 Ook hebben we een break-down-schets gemaakt:
 
-(hier break-down-schets)
-
+![breakdownschets](https://user-images.githubusercontent.com/112859814/191837680-0a91d9e4-19ce-48af-8a14-49851ae45e6a.jpg)
 
 Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu teveel werk is om de kaart naar het midden te vergroten. Het plan is nu om de kaart recht omhoog te laten springen. De kaarten gaan omhoog als je er overheen gaat met de muis (hover) en als je erop klikt springt de kaart volledig omhoog. Vervolgens kan je via de visitekaart button/link naar het visitekaartje van de eigenaar. 
 
