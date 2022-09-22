@@ -20,19 +20,16 @@ Naast bovenstaande rollen zullen we samen het project coderen in HTML, CSS, Java
 
 We zijn begonnen met het maken van verschillende schetsen en hebben uiteindelijk een schets gezamenlijk uitgekozen. Robin heeft de laatste versie geschetst. Het idee is dat alle visite kaartjes (25 kaartjes van squad A) samen een kaartenspel vormen. De kaarten (visitekaartjes) zijn dan onderaan de pagina verzameld op een rij. Door te klikken op je gekozen kaart springt de kaart naar boven en wordt visitekaartje zichtbaar met gegevens van de developer. 
 
-
 ![schets magic universe](https://user-images.githubusercontent.com/94745953/189854980-62d20de9-60c3-4b1b-9ef4-1f359bafe421.jpeg)
+
+
+![schets magic universe](https://user-images.githubusercontent.com/94745953/191831950-31037305-7ff0-467a-bfb9-1d867dce5112.jpg)
 
 
 Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu teveel werk is om de kaart naar het midden te vergroten. Het plan is nu om de kaart recht omhoog te laten springen. De kaarten gaan omhoog als je er overheen gaat met de muis (hover) en als je erop klikt springt de kaart volledig omhoog. Vervolgens kan je via de visitekaart button/link naar het visitekaartje van de eigenaar. 
 
-![IMG_0361](https://user-images.githubusercontent.com/94745953/191831950-31037305-7ff0-467a-bfb9-1d867dce5112.jpg)
 
-
-
-
-
-![IMG_0362](https://user-images.githubusercontent.com/112859814/191830272-2b7e27de-4258-4713-8786-b7ef7db0121c.jpg)
+![schets magic universe versie 2](https://user-images.githubusercontent.com/112859814/191830272-2b7e27de-4258-4713-8786-b7ef7db0121c.jpg)
 
 
 # Bouwen 
