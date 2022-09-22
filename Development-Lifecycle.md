@@ -30,6 +30,14 @@ We zijn begonnen met het maken van verschillende schetsen en hebben uiteindelijk
 Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu teveel werk is om de kaart naar het midden te vergroten. Het plan is nu om de kaart recht omhoog te laten springen. Als de kaart omhoog is, is het mogelijk om via een link naar het visitekaartje van de eigenaar te gaan.
 
 
+Vervolgens hebben we geprobeerd dat de kaart omhoog gaat en in het midden draait van achterkant naar de voorkant van de kaart, helaas was dit ook niet gelukt, hierdoor zijn we toch voor optie 3 gegaan, zie schets 2. Kaarten gaan omhoog als je er overheen gaat met de muis (hover) en als je erop klikt springt de kaart volledig omhoog zodat je vervolgens via visitekaart button/link naar GitHub visitekaartje gaat van eigenaar. 
+
+![IMG_0361](https://user-images.githubusercontent.com/94745953/191831950-31037305-7ff0-467a-bfb9-1d867dce5112.jpg)
+
+
+
+
+
 ![IMG_0362](https://user-images.githubusercontent.com/112859814/191830272-2b7e27de-4258-4713-8786-b7ef7db0121c.jpg)
 
 
