@@ -13,10 +13,7 @@ Later heeft Fatima zich bij het project gevoegd. We zijn nu met 6 teamleden.
 Naast bovenstaande rollen zullen we samen het project coderen in HTML, CSS, JavaScript. 
 
 
-
-
 ![team canvas- magic universe](https://user-images.githubusercontent.com/94745953/189851159-744a7e46-ab82-4b38-9ee9-f61ec188ab68.jpeg)
-
 
 
 # Ontwerpen
@@ -27,10 +24,7 @@ We zijn begonnen met het maken van verschillende schetsen en hebben uiteindelijk
 ![schets magic universe](https://user-images.githubusercontent.com/94745953/189854980-62d20de9-60c3-4b1b-9ef4-1f359bafe421.jpeg)
 
 
-Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu teveel werk is om de kaart naar het midden te vergroten. Het plan is nu om de kaart recht omhoog te laten springen. Als de kaart omhoog is, is het mogelijk om via een link naar het visitekaartje van de eigenaar te gaan.
-
-
-Vervolgens hebben we geprobeerd dat de kaart omhoog gaat en in het midden draait van achterkant naar de voorkant van de kaart, helaas was dit ook niet gelukt, hierdoor zijn we toch voor optie 3 gegaan, zie schets 2. Kaarten gaan omhoog als je er overheen gaat met de muis (hover) en als je erop klikt springt de kaart volledig omhoog zodat je vervolgens via visitekaart button/link naar GitHub visitekaartje gaat van eigenaar. 
+Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu teveel werk is om de kaart naar het midden te vergroten. Het plan is nu om de kaart recht omhoog te laten springen. De kaarten gaan omhoog als je er overheen gaat met de muis (hover) en als je erop klikt springt de kaart volledig omhoog. Vervolgens kan je via de visitekaart button/link naar het visitekaartje van de eigenaar. 
 
 ![IMG_0361](https://user-images.githubusercontent.com/94745953/191831950-31037305-7ff0-467a-bfb9-1d867dce5112.jpg)
 
@@ -43,7 +37,7 @@ Vervolgens hebben we geprobeerd dat de kaart omhoog gaat en in het midden draait
 
 # Bouwen 
  
-Om de projectstructuur te behouden, hebben we onderling afgesproken hoe wij HTML, CSS en Javascript gaan verdelen binnen het team zodat iedereen de kans krijgt om een onderdeel te coderen. Arexan heeft eerst de opdracht geforkt vanuit Github en een index.html, style.css, main.js aangemaakt en vervolgens gepusht zodat de rest van het team een pull konden doen. Vervolgens hebben we besproken hoe wij de opmaak gaan maken in onze index.html pagina. Omdat het idee een kaartenspel is hebben wij voornamelijk div class= "container" + div class="card" gebruikt om alle 25 kaarten aan te maken en vervolgens gestyled in CSS met .container en .card, met deze basis kunnen wij verder bouwen en stylen in CSS en Javascript. 
+Om de projectstructuur te behouden, hebben we onderling afgesproken hoe wij HTML, CSS en Javascript gaan verdelen binnen het team zodat iedereen de kans krijgt om een onderdeel te coderen. Arexan heeft eerst de opdracht geforkt vanuit Github en een index.html, style.css, main.js aangemaakt en vervolgens gepusht zodat de rest van het team een pull konden doen. Vervolgens hebben we besproken hoe wij de opmaak gaan maken in onze index.html pagina. Omdat het idee een kaartenspel is hebben wij voornamelijk div class= "container" + div class= "card" gebruikt om alle 25 kaarten aan te maken en vervolgens gestyled in CSS met .container en .card, met deze basis kunnen wij verder bouwen en stylen in CSS en Javascript. 
 
 We hebben gewerkt met verschillende methoden. Voorbeelden hiervan zijn:
 
@@ -63,10 +57,6 @@ Javascript:
 * const - let
 * setTimeout
 * addEvenListener 
- 
-
-
-
 
 # Integreren
 
