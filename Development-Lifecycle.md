@@ -29,6 +29,10 @@ We zijn begonnen met het maken van verschillende schetsen en hebben uiteindelijk
 
 Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu teveel werk is om de kaart naar het midden te vergroten. Het plan is nu om de kaart recht omhoog te laten springen. Als de kaart omhoog is, is het mogelijk om via een link naar het visitekaartje van de eigenaar te gaan.
 
+
+![IMG_0362](https://user-images.githubusercontent.com/112859814/191830272-2b7e27de-4258-4713-8786-b7ef7db0121c.jpg)
+
+
 # Bouwen 
  
 Om de projectstructuur te behouden, hebben we onderling afgesproken hoe wij HTML, CSS en Javascript gaan verdelen binnen het team zodat iedereen de kans krijgt om een onderdeel te coderen. Arexan heeft eerst de opdracht geforkt vanuit Github en een index.html, style.css, main.js aangemaakt en vervolgens gepusht zodat de rest van het team een pull konden doen. Vervolgens hebben we besproken hoe wij de opmaak gaan maken in onze index.html pagina. Omdat het idee een kaartenspel is hebben wij voornamelijk div class= "container" + div class="card" gebruikt om alle 25 kaarten aan te maken en vervolgens gestyled in CSS met .container en .card, met deze basis kunnen wij verder bouwen en stylen in CSS en Javascript. 
@@ -43,8 +47,8 @@ We hebben gewerkt met verschillende methoden. Voorbeelden hiervan zijn:
 
 # Integreren
 
-Als het project klaar is, gaan we deze live zetten via GitHub.
+Als het project klaar is, gaan we deze live zetten via GitHub. We zetten de link in de beschrijving zodat iedereen onze site kan bezoeken.
 
 # Testen
 
-We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. Vervolgens gaan we weer terug naar het bouwen.
+We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. Vervolgens gaan we weer terug naar het bouwen. We blijven de site testen en staan open voor feedback.
