@@ -25,6 +25,10 @@ We zijn begonnen met het maken van verschillende schetsen en hebben uiteindelijk
 
 ![schets magic universe](https://user-images.githubusercontent.com/94745953/191831950-31037305-7ff0-467a-bfb9-1d867dce5112.jpg)
 
+Ook hebben we een break-down-schets gemaakt:
+
+(hier break-down-schets)
+
 
 Na een periode van bouwen en testen zijn we erachter gekomen dat het voor nu teveel werk is om de kaart naar het midden te vergroten. Het plan is nu om de kaart recht omhoog te laten springen. De kaarten gaan omhoog als je er overheen gaat met de muis (hover) en als je erop klikt springt de kaart volledig omhoog. Vervolgens kan je via de visitekaart button/link naar het visitekaartje van de eigenaar. 
 
