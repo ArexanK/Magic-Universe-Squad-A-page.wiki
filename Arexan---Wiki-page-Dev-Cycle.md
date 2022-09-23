@@ -73,7 +73,9 @@ Javascript:
 * setTimeout
 * addEvenListener 
 
-#💈 Integreren 
+
+
+# #💈 Integreren 
 
 Project is klaar, iedereen merged zijn laatste stukje naar "main" page dan zetten we het live. We zetten de link in de beschrijving zodat iedereen onze site kan bezoeken.
 
