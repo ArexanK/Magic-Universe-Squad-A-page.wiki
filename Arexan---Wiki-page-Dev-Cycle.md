@@ -81,6 +81,6 @@ Project is klaar, iedereen merged zijn laatste stukje naar "main" page dan zette
 
 # 🧪Testen
 
-We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. Vervolgens gaan we weer terug naar het bouwen. We blijven de site testen en staan open voor feedback. 
+We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is, buttons werken niet en het lukt niet dat de kaarten omhoog gaan. We gaan opnieuw naar bouwen en later weer testen.
 
-Wij zijn doorgegaan met testen nadat de media queries en stukje javascript is toegevoegd. Alles werkt zoals het moet en iedereen is tevreden met de squad page.  
+Wij zijn doorgegaan met testen nadat de media queries en stukje javascript is toegevoegd. Buttons werken en kaarten bewegen mee zoals het moet. Alles werkt zoals het moet en iedereen is tevreden met de squad page.
