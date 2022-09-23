@@ -72,10 +72,12 @@ Javascript:
 * setTimeout
 * addEvenListener 
 
-# Integreren
+# Integreren 
 
-Als het project klaar is, gaan we deze live zetten via GitHub. We zetten de link in de beschrijving zodat iedereen onze site kan bezoeken.
+Project is klaar, iedereen merged zijn laatste stukje naar "main" page dan zetten we het live. We zetten de link in de beschrijving zodat iedereen onze site kan bezoeken.
 
 # Testen
 
-We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. Vervolgens gaan we weer terug naar het bouwen. We blijven de site testen en staan open voor feedback.
+We zijn tijdens het bouwen continu aan het testen of ons idee werkt. We zijn erachter gekomen dat onze site nog niet erg responsive is. Vervolgens gaan we weer terug naar het bouwen. We blijven de site testen en staan open voor feedback. 
+
+Wij zijn doorgegaan met testen nadat de media queries en stukje javascript is toegevoegd. Alles werkt zoals het moet en iedereen is tevreden met de squad page.  
